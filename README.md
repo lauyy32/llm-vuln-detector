@@ -1,5 +1,9 @@
 # LLM-VulnDetector
 
+## RQ1扩展更新（2026-12-03）
+
+新增15例已完成三模型四组实验，联合成功数为7B 6/15、14B 2/15、DeepSeek 13/15。原8例复验及扩展的八步证据已经归档。[流程与结果](docs/RQ1-EXTENSION-20261203.md)。
+
 > 基于 LLM 的 HTTP 攻击载荷识别原型（CoT 分步推理增强版） | LLM-Assisted HTTP Attack Payload Classifier (CoT-Enhanced)
 
 输入一条原始 HTTP 请求 → 多维上下文解析（编码检测 + 混淆分析 + 正则预扫描）→ LLM CoT 分步推理 → 输出该请求是否疑似包含某类攻击 payload。
@@ -616,3 +620,4 @@ MIT
 ---
 
 <p align="center">Author: <a href="https://github.com/lauyy32">lauyy32</a></p>
+
